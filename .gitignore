@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+*.blend*
+*.abc
+*.obj
+*.fbx
+*.glb
+*.log
+*.json
+*.png
+*.jpg
+!docs/zones-1.jpg
+practice/
+private/
+.env*
+.vscode/
+.DS_Store

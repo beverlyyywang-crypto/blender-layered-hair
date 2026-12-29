@@ -1,0 +1,4 @@
+interface:
+  display_name: "Blender 层次发型工坊"
+  short_description: "从发型参考图和三视图到可编辑发丝，检查层次、弧度与发尾断层"
+  default_prompt: "请用 $blender-layered-hair 按参考图做一版可编辑的分层长发，检查侧面弧度和背面发尾。"
